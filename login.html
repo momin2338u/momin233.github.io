@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login - Hyun Store</title>
+  <link rel="stylesheet" href="login.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+<div class="box">
+  <div class="logo">
+    <h1>Hyun Store</h1>
+  </div>
+  <h2>Login to Your Account</h2>
+
+  <form>
+    <div class="input-group">
+      <label for="email">Email Address</label>
+      <input id="email" type="email" placeholder="Enter your email">
+    </div>
+    <div class="input-group">
+      <label for="password">Password</label>
+      <input id="password" type="password" placeholder="Enter your password">
+    </div>
+    <button type="button" onclick="login()">Login</button>
+  </form>
+
+  <div class="divider">
+    <span>Or</span>
+  </div>
+
+  <div class="social-login">
+    <button class="social-btn google" onclick="loginWithGoogle()"><i class="fab fa-google"></i> Login with Google</button>
+    <button class="social-btn facebook" onclick="loginWithFacebook()"><i class="fab fa-facebook-f"></i> Login with Facebook</button>
+  </div>
+
+  <div class="links">
+    <a href="#" class="forgot">Forgot Password?</a>
+    <p>Don't have an account? <a href="register.html" class="register-link">Register here</a></p>
+  </div>
+</div>
+
+<script src="auth.js"></script>
+</body>
+</html>

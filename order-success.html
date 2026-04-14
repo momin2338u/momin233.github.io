@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Success</title>
+  <p style="color: crimson;"><strong>Tracking ID:</strong> <span id="trackingId"></span></p>
+  <link rel="stylesheet" href="order-success.css">
+  
+   
+  
+</head>
+<body>
+  <div class="success-box">
+    <h1>Order Placed Successfully 🎉</h1>
+    <p id="orderDate"></p>
+    <div id="orderItems"></div>
+    <h3>Total: <span id="orderTotal">$0</span></h3>
+  </div>
+
+  <script>
+    const trackingIdEl = document.getElementById("trackingId");
+    const orderItemsEl = document.getElementById("orderItems");
+    const orderTotalEl = document.getElementById("orderTotal");
+    const orderDateEl = document.getElementById("orderDate");
+
+    const lastOrder = JSON.parse(localStorage.getItem("lastOrder"));
+
+    if (!lastOrder || !lastOrder.items || lastOrder.items.length === 0) {
+      orderItemsEl.innerHTML = "<p>No order found.</p>";
+    } else {
+      orderDateEl.textContent = "Order Date: " + lastOrder.date;
+
+      let html = "";
+      lastOrder.items.forEach(function (item) {
+        html += `
+          <div class="order-item">
+            <img src="${item.img}" alt="${item.name}">
+            <div>
+              <h4>${item.name}</h4>
+              <p>Price: $${item.price}</p>
+              <p>Quantity: ${item.quantity}</p>
+              <p>Subtotal: $${Number(item.price) * Number(item.quantity)}</p>
+            </div>
+          </div>
+        `;
+      });
+
+      orderItemsEl.innerHTML = html;
+      orderTotalEl.textContent = "$" + lastOrder.total;
+    }
+    trackingIdEl.textContent = lastOrder.trackingId;
+  </script>
+</body>
+</html>

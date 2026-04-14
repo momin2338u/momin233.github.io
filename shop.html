@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hyun Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Hyun Store</div>
+            <input type="text" placeholder="Search products....." class="search">
+
+            <div class="login">
+                
+            </div>
+            <div class="cart">
+                🛒
+                <span class="cart-count">0</span>
+                <div class="cart-dropdown">
+                    <div class="cart-items">
+                        <p class="empty">Your cart is empty</p>
+                    </div>
+                    <div class="cart-footer">
+                        <p>Total: <span class="Total-Price">$0</span></p>
+                        <button class="checkout-btn" onclick="clearCart()">Checkout</button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+ <a href="index.html" class="back-btn">← Back to Store</a>
+
+ <section class="products">
+
+ <!-- Product 1 -->
+        <div class="product-card" data-category="Shoes">
+            <div class="card-badge">🔥 Best Seller</div>
+            <div class="image-container">
+                <a href="product.html">
+                    <img src="https://rukminim2.flixcart.com/image/480/580/kkprmvk0/shoe/b/f/w/9-shark-9-pro-air-black-original-imagyyazyzdgsyfa.jpeg?q=90" alt="Pro Air Shark">
+                </a>
+            </div>
+            <h3>Pro Air Shark Shoes</h3>
+            <div class="card-stars">★★★★★ <span>(231)</span></div>
+            <p class="card-price">$55 <span class="old-price">$80</span></p>
+            <button class="add-to-cart"
+                data-name="Pro Air Shark Shoes"
+                data-price="55"
+                data-img="https://rukminim2.flixcart.com/image/480/580/kkprmvk0/shoe/b/f/w/9-shark-9-pro-air-black-original-imagyyazyzdgsyfa.jpeg?q=90">
+                Add to Cart
+            </button>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card" data-category="Shoes">
+            <div class="card-badge">⭐ Premium</div>
+            <div class="image-container">
+                <a href="product2.html">
+                    <img src="https://rukminim2.flixcart.com/image/480/580/xif0q/shoe/e/x/e/-original-imahbwjzkkmchawt.jpeg?q=90" alt="Nike Revolution 6">
+                </a>
+            </div>
+            <h3>NIKE Revolution 6</h3>
+            <div class="card-stars">★★★★★ <span>(512)</span></div>
+            <p class="card-price">$200 <span class="old-price">$260</span></p>
+            <button class="add-to-cart"
+                data-name="NIKE Revolution 6"
+                data-price="200"
+                data-img="https://rukminim2.flixcart.com/image/480/580/xif0q/shoe/e/x/e/-original-imahbwjzkkmchawt.jpeg?q=90">
+                Add to Cart
+            </button>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card" data-category="Shoes">
+            <div class="card-badge">✨ Limited</div>
+            <div class="image-container">
+                <a href="product3.html">
+                    <img src="https://rukminim2.flixcart.com/image/480/580/xif0q/shoe/k/x/x/-original-imah4kgfeebtpwjb.jpeg?q=90" alt="Nike Air Max">
+                </a>
+            </div>
+            <h3>Nike Air Max Golden Edition</h3>
+            <div class="card-stars">★★★★☆ <span>(189)</span></div>
+            <p class="card-price">$100 <span class="old-price">$140</span></p>
+            <button class="add-to-cart"
+                data-name="Nike Air Max Golden Edition"
+                data-price="100"
+                data-img="https://rukminim2.flixcart.com/image/480/580/xif0q/shoe/k/x/x/-original-imah4kgfeebtpwjb.jpeg?q=90">
+                Add to Cart
+            </button>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card" data-category="Perfume">
+            <div class="card-badge">💎 Luxury</div>
+            <div class="image-container">
+                <a href="product4.html">
+                    <img src="https://allurebeauty.pk/cdn/shop/files/Christian_dior_mob.jpg?v=1724746831&width=320" alt="Christian Dior">
+                </a>
+            </div>
+            <h3>Christian Dior Perfume</h3>
+            <div class="card-stars">★★★★★ <span>(98)</span></div>
+            <p class="card-price">$200 <span class="old-price">$280</span></p>
+            <button class="add-to-cart"
+                data-name="Christian Dior Perfume"
+                data-price="200"
+                data-img="https://allurebeauty.pk/cdn/shop/files/Christian_dior_mob.jpg?v=1724746831&width=320">
+                Add to Cart
+            </button>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="product-card" data-category="Gaming">
+            <div class="card-badge">🎮 Gaming</div>
+            <div class="image-container">
+                <a href="product5.html">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Xbox-360-Pro-wController.jpg/250px-Xbox-360-Pro-wController.jpg" alt="Xbox 360">
+                </a>
+            </div>
+            <h3>xBox 360</h3>
+            <div class="card-stars">★★★★☆ <span>(1,204)</span></div>
+            <p class="card-price">$100 <span class="old-price">$150</span></p>
+            <button class="add-to-cart"
+                data-name="xBox 360"
+                data-price="100"
+                data-img="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Xbox-360-Pro-wController.jpg/250px-Xbox-360-Pro-wController.jpg">
+                Add to Cart
+            </button>
+        </div>
+  <!--Product 6-->
+            <div class="product-card" data-category="Gaming">
+                <div class="card-badge">🎮 Gaming</div>
+                <div class="image-container">
+                    <a href="product6.html"><img src="https://i.ebayimg.com/images/g/NzgAAOSw6N9kSyuZ/s-l1600.webp" alt="Xbox 360"></a>
+                </div>
+                <h3>MSI B350</h3>
+                            <div class="card-stars">★★★★☆ <span>(1,204)</span></div>
+
+            <p class="card-price">$152 <span class="old-price">$200</span></p>
+                <button class="add-to-cart"
+                    data-name="MSI B350"
+                    data-price="152"
+                    data-img="https://i.ebayimg.com/images/g/NzgAAOSw6N9kSyuZ/s-l1600.webp">
+                    Add to Cart
+                </button>
+            </div>
+            <!--Product 7-->
+            <div class="product-card" data-category="Clothes">
+                <div class="card-badge">Clothes</div>
+                <div class="image-container">
+                    <a href="product7.html"><img src="https://i.ebayimg.com/images/g/348AAeSwJQppw8FV/s-l1600.webp"></a>
+                </div>
+                <h3>Varsity Jacket</h3>
+                <div class="card-stars">★★★★☆ <span>(1,000)</span></div>
+                <p class="card-price">$18 <span class="old-price">$25</span></p>
+                <button class="add-to-cart"
+                data-name="Varsity Jacket"
+                data-price="18"
+                data-img="https://i.ebayimg.com/images/g/348AAeSwJQppw8FV/s-l1600.webp">
+                Add to Cart
+            </button>
+            </div>
+
+    </section>
+
+    <script src="script.js"></script>
+    <script src="chatbot.js"></script>
+    <h2>Products</h2>
+<div id="shopProducts"></div>
+
+<!-- Chatbot UI -->
+<button class="chat-toggle-btn" id="chatToggleBtn" aria-label="Open chat">
+  💬
+  <span class="chat-status-dot"></span>
+</button>
+
+<div class="chatbot-container" Asc id="chatbotContainer">
+  <div class="chat-header">
+    <div class="chat-header-info">
+      <h2>Hyun AI Assistant</ Asc h2>
+      <p>Online now • Usually replies instantly</p>
+    </div>
+    <button class="close-chat-btn" id="closeChatBtn" aria-label="Close chat">×</button>
+  </div>
+
+  <div class="chat-body" id="chatBody">
+    <div class="message bot-message">
+      Hi! Welcome to Hyun Store. I can help with products, shipping, returns, and prices.
+    </div>
+  </div>
+
+  <div class="faq-buttons">
+    <button class="faq-btn" data-question="Show me shoes">Shoes</button>
+    <button class="faq-btn" data-question="Show me perfume">Perfume</button>
+    <button Asc class="faq-btn" data-question="Show me gaming products">Gaming</button>
+    <button class="faq-btn" data-question="What is your return policy?">Returns</button>
+    <button class="faq-btn" data-question="Do you offer shipping?">Shipping</button>
+    <button class="faq-btn" data-question="Show me budget products">Budget</button>
+  </div>
+
+  <div class=" Asc chat-footer">
+    <input type="text" id="chatInput" placeholder="Ask about products, shipping, returns..." />
+    <button id="sendButton">Send</button>
+  </div>
+</div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

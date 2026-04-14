@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Track Order - Hyun Store</title>
+  <link rel="stylesheet" href="checkout.css" />
+  <style>
+    
+    .track-box {
+      max-width: 700px;
+      margin: auto;
+      background: #1a1a1a;
+      padding: 30px;
+      border-radius: 16px;
+    }
+
+    .track-box h1 {
+      margin-bottom: 20px;
+      color: crimson;
+      
+      
+    }
+
+    .track-box input {
+      width: 100%;
+      padding: 14px;
+      border-radius: 10px;
+      border: 1px solid #333;
+      background: #111;
+      color: white;
+      margin-bottom: 12px;
+    }
+
+    .track-box button {
+      padding: 14px 20px;
+      border: none;
+      border-radius: 10px;
+      background: crimson;
+      color: white;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .track-result {
+      margin-top: 25px;
+      padding: 20px;
+      background: #111;
+      border-radius: 12px;
+      border: 1px solid #333;
+    }
+
+    .status {
+      color: crimson;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="track-box">
+    <h1>Track Your Order</h1>
+   <input type="text" id="trackingInput" placeholder="Enter Tracking ID">
+
+<p style="text-align:center; margin:10px 0;">OR</p>
+
+<input type="text" id="emailInput" placeholder="Enter Email or Phone">
+
+<button id="trackBtn">Find Order</button>
+
+    
+
+    <div id="trackResult" class="track-result" style="display: none;"></div>
+  </div>
+
+  <script>
+   const trackingInput = document.getElementById("trackingInput");
+const emailInput = document.getElementById("emailInput");
+const trackBtn = document.getElementById("trackBtn");
+const trackResult = document.getElementById("trackResult");
+
+trackBtn.addEventListener("click", function () {
+  const trackingId = trackingInput.value.trim().toUpperCase();
+  const emailOrPhone = emailInput.value.trim().toLowerCase();
+
+  const orders = JSON.parse(localStorage.getItem("orders")) || [];
+
+  let foundOrder = null;
+
+  // 🔍 Search by tracking ID
+  if (trackingId) {
+    foundOrder = orders.find(order => order.trackingId === trackingId);
+  }
+  
+
+  // 🔍 Search by email or phone
+  if (!foundOrder && emailOrPhone) {
+    foundOrder = orders.find(order =>
+      order.customer.email.toLowerCase() === emailOrPhone ||
+      order.customer.phone.toLowerCase() === emailOrPhone
+      
+    );
+  }
+
+  if (!foundOrder) {
+    trackResult.style.display = "block";
+    trackResult.innerHTML = "<p>❌ Order not found. Please check your details.</p>";
+    return;
+  }
+
+  trackResult.style.display = "block";
+  trackResult.innerHTML = `
+    <h3>Order Found ✅</h3>
+    <p><strong>Tracking ID:</strong> ${foundOrder.trackingId}</p>
+    <p><strong>Name:</strong> ${foundOrder.customer.name}</p>
+    <p><strong>Email:</strong> ${foundOrder.customer.email}</p>
+    <p><strong>Date:</strong> ${foundOrder.date}</p>
+    <p><strong>Status:</strong> <span style="color:crimson">${foundOrder.status}</span></p>
+    <p><strong>Total:</strong> $${foundOrder.total}</p>
+  `;
+});
+  </script>
+</body>
+</html>

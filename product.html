@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Pro Air Shark — Hyun Store</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="product.css">
+</head>
+<body>
+
+
+   <!-- NAVBAR -->
+  <header>
+    <nav class="navbar">
+
+      <!-- Left: Logo + Nav Links -->
+      <div class="nav-left">
+        <div class="logo">
+          <span class="logo-icon">H</span>
+          <span class="logo-text">YUN STORE</span>
+        </div>
+        <ul class="nav-links">
+          <li><a href="#" class="nav-link active">Home</a></li>
+          <li><a href="shop.html" class="nav-link">Shop</a></li>
+          <li>
+            <a href="#" class="nav-link nav-dropdown-trigger">Collections <span class="nav-arrow">▾</span></a>
+            <div class="nav-mega-dropdown">
+              <div class="mega-col">
+                <span class="mega-heading">Categories</span>
+                <a href="#">👟 Shoes</a>
+                <a href="#">🌸 Perfume</a>
+                <a href="#">🎮 Gaming</a>
+                <a href="#">👕 Clothes</a>
+              </div>
+              <div class="mega-col">
+                <span class="mega-heading">Highlights</span>
+                <a href="#">🔥 New Arrivals</a>
+                <a href="#">⭐ Best Sellers</a>
+                <a href="#">💎 Luxury Picks</a>
+                <a href="#">💸 Budget Finds</a>
+              </div>
+            </div>
+          </li>
+          <li><a href="#" class="nav-link">Deals</a></li>
+        </ul>
+      </div>
+
+      <!-- Center: Search -->
+      <div class="nav-center">
+        <div class="search-wrapper">
+          <span class="search-icon">🔍</span>
+          <input type="text" placeholder="Search products, brands..." class="search" id="searchInput">
+      
+          <kbd class="search-kbd">⌘K</kbd>
+        </div>
+      </div>
+
+      <!-- Right: Controls -->
+      <div class="nav-right">
+
+        <!-- Dark/Light Mode Toggle -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" title="Toggle light/dark mode">
+          <span class="theme-icon-dark">🌙</span>
+          <span class="theme-icon-light">☀️</span>
+          <div class="theme-toggle-track">
+            <div class="theme-toggle-thumb"></div>
+          </div>
+        </button>
+
+        <!-- Wishlist -->
+        <button class="nav-icon-btn" aria-label="Wishlist">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+          </svg>
+        </button>
+
+        <!-- Login Button -->
+        <button class="login-btn" id="loginBtn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+            <circle cx="12" cy="7" r="4"/>
+          </svg>
+          <span>Sign In</span>
+        </button>
+
+        <!-- Cart -->
+        <div class="cart">
+          <button class="nav-icon-btn cart-btn" aria-label="Cart">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+            </svg>
+            <span class="cart-count">0</span>
+          </button>
+          <div class="cart-dropdown">
+            <div class="cart-items">
+              <p class="empty">Your cart is empty</p>
+            </div>
+            <div class="cart-footer">
+              <p>Total: <span class="Total-Price">$0</span></p>
+              <a href="checkout.html"><button class="checkout-btn">Checkout</button></a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </nav>
+  </header>
+
+  <!-- LOGIN MODAL -->
+  <div class="modal-overlay" id="loginModal">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose">×</button>
+      <div class="modal-header">
+        <div class="modal-logo">H</div>
+        <h2>Welcome Back</h2>
+        <p>Sign in to your Hyun Store account</p>
+      </div>
+      <div class="modal-body">
+        <div class="input-group">
+          <label>Email Address</label>
+          <input type="email" placeholder="you@example.com" class="modal-input">
+        </div>
+        <div class="input-group">
+          <label>Password</label>
+          <input type="password" placeholder="••••••••" class="modal-input">
+        </div>
+        <div class="modal-options">
+          <label class="remember-me"><input type="checkbox"> Remember me</label>
+          <a href="#" class="forgot-link">Forgot password?</a>
+        </div>
+        <button class="modal-submit-btn">Sign In</button>
+        <div class="modal-divider"><span>or continue with</span></div>
+        <div class="social-btns">
+          <button class="social-btn">🌐 Google</button>
+          <button class="social-btn">🍎 Apple</button>
+        </div>
+        <p class="modal-footer-text">Don't have an account? <a href="#">Create one</a></p>
+      </div>
+    </div>
+  </div>
+
+
+<a href="index.html" class="back-btn">← Back to Store</a>
+
+<section class="product-details">
+
+    <div class="product-image">
+        <img src="https://rukminim2.flixcart.com/image/480/580/kkprmvk0/shoe/b/f/w/9-shark-9-pro-air-black-original-imagyyazyzdgsyfa.jpeg?q=90" alt="Pro Air Shark Shoes">
+    </div>
+
+    <div class="product-info">
+        <span class="product-badge">🔥 Best Seller</span>
+
+        <h1>Pro Air Shark Shoes</h1>
+
+        <div class="stars">
+            ★★★★★ <span>(4.8 · 231 reviews)</span>
+        </div>
+
+        <p class="price">$55 <span class="price-old">$80</span></p>
+
+        <p class="description">
+            Premium running shoes built for speed and all-day comfort. Shark-inspired design with air-cushion sole technology for maximum performance.
+        </p>
+
+        <ul class="features">
+            <li>Air cushion sole for shock absorption</li>
+            <li>Breathable mesh upper</li>
+            <li>Anti-slip rubber outsole</li>
+            <li>Lightweight at only 280g</li>
+        </ul>
+
+        <div class="quantity-section">
+            <label>Quantity:</label>
+            <div class="qty-controls">
+                <button class="qty-btn" onclick="changeQty(-1)">−</button>
+                <div class="qty-display" id="qtyDisplay">1</div>
+                <button class="qty-btn" onclick="changeQty(1)">+</button>
+            </div>
+        </div>
+
+        <div class="btn-row">
+            <button
+                class="btn-cart"
+                id="productAddToCart"
+                data-name="Pro Air Shark Shoes"
+                data-price="55"
+                data-img="https://rukminim2.flixcart.com/image/480/580/kkprmvk0/shoe/b/f/w/9-shark-9-pro-air-black-original-imagyyazyzdgsyfa.jpeg?q=90">
+                🛒 Add to Cart
+            </button>
+            <button class="btn-buy">⚡ Buy Now</button>
+        </div>
+
+        <div class="added-msg" id="addedMsg">✓ Added to cart!</div>
+    </div>
+
+</section>
+
+<!-- Cursor Elements — inside body, before scripts -->
+<div class="gaming-cursor"></div>
+<div class="gaming-cursor-ring"></div>
+
+<script>
+  // ── Cart System ──
+  let cartItems = JSON.parse(localStorage.getItem("cart")) || [];
+  const cartCountEl  = document.querySelector(".cart-count");
+  const cartItemsBox = document.querySelector(".cart-items");
+  const totalPriceEl = document.querySelector(".Total-Price");
+  const cartDiv      = document.querySelector(".cart");
+  const dropdown     = document.querySelector(".cart-dropdown");
+
+  function saveCart() {
+    localStorage.setItem("cart", JSON.stringify(cartItems));
+  }
+
+  function updateCart() {
+    cartItems = JSON.parse(localStorage.getItem("cart")) || [];
+    if (!cartCountEl || !cartItemsBox || !totalPriceEl) return;
+
+    let totalItems = 0, totalPrice = 0, html = "";
+
+    if (cartItems.length === 0) {
+      cartCountEl.textContent = "0";
+      cartItemsBox.innerHTML = "<p style='color:#999;font-size:13px;'>Your cart is empty</p>";
+      totalPriceEl.textContent = "$0";
+      return;
+    }
+
+    cartItems.forEach(function(item, index) {
+      totalItems += item.quantity;
+      totalPrice += item.price * item.quantity;
+      html += '<div class="cart-item-row">'
+        + '<img src="' + item.img + '" alt="' + item.name + '">'
+        + '<div class="cart-item-info">'
+        + '<span class="cart-item-name">' + item.name + '</span>'
+        + '<span class="cart-item-price">$' + item.price + ' x ' + item.quantity + '</span>'
+        + '</div>'
+        + '<button class="remove-btn" data-index="' + index + '">✕</button>'
+        + '</div>';
+    });
+
+    cartCountEl.textContent = totalItems;
+    cartItemsBox.innerHTML = html;
+    totalPriceEl.textContent = "$" + totalPrice;
+
+    document.querySelectorAll(".remove-btn").forEach(function(btn) {
+      btn.addEventListener("click", function(e) {
+        e.stopPropagation();
+        cartItems.splice(Number(btn.getAttribute("data-index")), 1);
+        saveCart();
+        updateCart();
+      });
+    });
+  }
+
+  updateCart();
+
+  if (dropdown) dropdown.style.display = "none";
+  if (cartDiv && dropdown) {
+    cartDiv.addEventListener("click", function(e) {
+      e.stopPropagation();
+      dropdown.style.display = dropdown.style.display === "block" ? "none" : "block";
+    });
+    document.addEventListener("click", function() {
+      dropdown.style.display = "none";
+    });
+  }
+
+  // ── Quantity ──
+  let qty = 1;
+  function changeQty(change) {
+    qty = Math.max(1, qty + change);
+    document.getElementById("qtyDisplay").textContent = qty;
+  }
+
+  // ── Add to Cart ──
+  const productAddToCartBtn = document.getElementById("productAddToCart");
+  productAddToCartBtn.addEventListener("click", function () {
+    let cartItems = JSON.parse(localStorage.getItem("cart")) || [];
+    const name  = productAddToCartBtn.getAttribute("data-name");
+    const price = Number(productAddToCartBtn.getAttribute("data-price"));
+    const img   = productAddToCartBtn.getAttribute("data-img");
+
+    const existingItem = cartItems.find(function (item) { return item.name === name; });
+    if (existingItem) {
+      existingItem.quantity += qty;
+    } else {
+      cartItems.push({ name: name, price: price, img: img, quantity: qty });
+    }
+
+    localStorage.setItem("cart", JSON.stringify(cartItems));
+    if (typeof updateCart === "function") updateCart();
+
+    const msg = document.getElementById("addedMsg");
+    if (msg) {
+      msg.textContent = "✓ Added " + qty + " item(s) to cart!";
+      msg.style.display = "block";
+      setTimeout(function () { msg.style.display = "none"; }, 2000);
+    }
+  });
+
+  // ── Custom Cursor ──
+  const cursor = document.querySelector(".gaming-cursor");
+  const ring   = document.querySelector(".gaming-cursor-ring");
+
+  if (cursor && ring) {
+    let mouseX = 0, mouseY = 0;
+    let ringX  = 0, ringY  = 0;
+
+    document.addEventListener("mousemove", function (e) {
+      mouseX = e.clientX;
+      mouseY = e.clientY;
+      cursor.style.left = mouseX + "px";
+      cursor.style.top  = mouseY + "px";
+    });
+
+    function animateRing() {
+      ringX += (mouseX - ringX) * 0.18;
+      ringY += (mouseY - ringY) * 0.18;
+      ring.style.left = ringX + "px";
+      ring.style.top  = ringY + "px";
+      requestAnimationFrame(animateRing);
+    }
+    animateRing();
+
+    document.querySelectorAll("a, button, img, input").forEach(function (el) {
+      el.addEventListener("mouseenter", function () {
+        cursor.classList.add("active");
+        ring.classList.add("active");
+      });
+      el.addEventListener("mouseleave", function () {
+        cursor.classList.remove("active");
+        ring.classList.remove("active");
+      });
+    });
+
+    document.addEventListener("mousedown", function () {
+      cursor.classList.add("click");
+      ring.classList.add("click");
+    });
+    document.addEventListener("mouseup", function () {
+      cursor.classList.remove("click");
+      ring.classList.remove("click");
+    });
+  }
+</script>
+
+</body>
+</html>

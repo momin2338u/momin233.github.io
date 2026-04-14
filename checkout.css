@@ -1,0 +1,172 @@
+/* ===== CHECKOUT PAGE ===== */
+
+.checkout-page {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: 40px;
+  padding: 40px;
+  background: #0d0d0d;
+  min-height: 100vh;
+  color: white;
+}
+
+/* LEFT SIDE */
+.checkout-left {
+  background: #1a1a1a;
+  padding: 30px;
+  border-radius: 16px;
+}
+
+.checkout-left h2 {
+  margin-bottom: 20px;
+}
+
+/* FORM */
+#checkoutForm {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+#checkoutForm input {
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #333;
+  background: #111;
+  color: white;
+  font-size: 14px;
+}
+
+#checkoutForm input:focus {
+  border-color: crimson;
+  box-shadow: 0 0 0 2px rgba(220,20,60,0.3);
+}
+
+#checkoutForm button {
+  margin-top: 10px;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  background: crimson;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#checkoutForm button:hover {
+  background: #111;
+}
+
+/* RIGHT SIDE */
+.checkout-right {
+  background: #1a1a1a;
+  padding: 25px;
+  border-radius: 16px;
+  height: fit-content;
+}
+
+/* ITEMS */
+.checkout-item {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #333;
+  padding-bottom: 10px;
+}
+
+.checkout-item img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.checkout-item h4 {
+  font-size: 14px;
+}
+
+/* TOTAL */
+.checkout-total {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+  color: crimson;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .checkout-page {
+    grid-template-columns: 1fr;
+  }
+}
+  body {
+      background: #0d0d0d;
+      color: white;
+      font-family: Arial, sans-serif;
+      padding: 40px;
+    }
+
+    .track-box {
+      max-width: 700px;
+      margin: auto;
+      background: #1a1a1a;
+      padding: 30px;
+      border-radius: 16px;
+    }
+
+    .track-box h1 {
+      margin-bottom: 20px;
+      color: crimson;
+    }
+
+    .track-box input {
+      width: 100%;
+      padding: 14px;
+      border-radius: 10px;
+      border: 1px solid #333;
+      background: #111;
+      color: white;
+      margin-bottom: 12px;
+    }
+
+    .track-box button {
+      padding: 14px 20px;
+      border: none;
+      border-radius: 10px;
+      background: crimson;
+      color: white;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .track-result {
+      margin-top: 25px;
+      padding: 20px;
+      background: #111;
+      border-radius: 12px;
+      border: 1px solid #333;
+    }
+
+    .status {
+      color: crimson;
+      font-weight: bold;
+    }
+    a{
+  
+background-color: crimson;
+    color: crimson;
+    
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.2s;
+}
+
+ a:hover {
+    background: #333;
+     color: gray;
+    transform: translateX(-3px);
+ 
+}
